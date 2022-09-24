@@ -1,1 +1,1 @@
-Specification, use case diagrmas, scenarios
+Specification, use case diagrams, scenarios
