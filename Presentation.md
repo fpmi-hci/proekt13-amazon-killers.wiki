@@ -1,1 +1,0 @@
-Link to the project's presentation with all details (specification, work organization, database schema etc)
