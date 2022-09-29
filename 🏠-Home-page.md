@@ -18,11 +18,11 @@ _Structure:_
 
 [⚙ Additional specification](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%E2%9A%99-Additional-specification)
 
-[Database schema](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/Database-schema)
+[🗄️ Database schema](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%F0%9F%97%84%EF%B8%8F-Database-schema)
 
-[Project's API](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/Project's-API)
+[ℹ️ Project's API](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%E2%84%B9%EF%B8%8F-Project's-API)
 
-[File diagram](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/File-diagram)
+[📁 File diagram](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%F0%9F%93%81-File-diagram)
 
 [🎞 Presentation](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%F0%9F%8E%9E-Presentation)
 
