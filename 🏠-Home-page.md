@@ -13,6 +13,12 @@ Create a game-changing web and mobile application for searching and buying book.
 
 ***
 _Structure:_
+[Database schema](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/Database-schema)
+[File diagram](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/File-diagram)
+[Project's API](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/Project's-API)
+[⚙ Additional specification](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%E2%9A%99-Additional-specification)
+[🎞 Presentation](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%F0%9F%8E%9E-Presentation)
+[📈 Specification](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%F0%9F%93%88-Specification)
 
 
 
