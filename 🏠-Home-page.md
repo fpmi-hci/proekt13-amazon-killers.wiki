@@ -22,6 +22,7 @@ _Structure:_
 
 [Project's API](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/Project's-API)
 
+[File diagram](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/File-diagram)
 
 [🎞 Presentation](https://github.com/fpmi-hci/proekt13-amazon-killers/wiki/%F0%9F%8E%9E-Presentation)
 
