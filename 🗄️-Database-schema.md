@@ -1,4 +1,3 @@
-Image of database schema and link to sql file.
 # Database schema
 
 ![image1](https://user-images.githubusercontent.com/50108213/208174412-d8bcc2ea-f017-44c5-9f60-69b47df9db29.png)
