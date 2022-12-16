@@ -1,1 +1,8 @@
-File diagram with description
+# Server
+
+
+# Web app
+
+
+# Mobile app
+
