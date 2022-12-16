@@ -1,4 +1,4 @@
-# Catalogue Microservice
+# Catalogue Microservice 📚
 
 Catalogue Microservice provides interface for working with book shop's catalogue. Main requests include:
 
@@ -12,7 +12,7 @@ POST /books - for adding new book to catalogue (body includes book's details)
 
 *Other requests allow to add, delete and edit categories and authors, as well as get individual categories, authors or books by identifier.*
 
-# Cart Microservice
+# Cart Microservice 🛒
 
 Cart Microservice provides interface for working with users' carts and favourites. Main requests include:
 
@@ -30,7 +30,7 @@ DELETE /favourites - for removing item from user's favourites list (query includ
 
 *Other requests allow to get individual cart and favourite items by identifier.*
 
-# Orders Microservice
+# Orders Microservice 🚚
 
 Orders Microservice provides interface for working with orders. Main requests include:
 
@@ -48,7 +48,7 @@ GET /addresses/user/{userId} - for getting all user's addresses list by user ide
 
 *Other requests allow to delete orders and addresses, as well as get individual orders and addresses by identifier.*
 
-# News Microservice
+# News Microservice 📰
 
 News Microservice provides interface for working with news. Main requests include:
 
