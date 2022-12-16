@@ -10,7 +10,7 @@ GET /books - for searching for books (query includes page size and page index, a
 
 POST /books - for adding new book to catalogue (body includes book's details)
 
-Other requests allow to add, delete and edit categories and authors, as well as get individual categories, authors or books by identifier.
+*Other requests allow to add, delete and edit categories and authors, as well as get individual categories, authors or books by identifier.*
 
 # Cart Microservice
 
@@ -28,7 +28,7 @@ DELETE /cart - for removing item from user's cart (query includes user identifie
 
 DELETE /favourites - for removing item from user's favourites list (query includes user identifier and item identifier)
 
-Other requests allow to get individual cart and favourite items by identifier.
+*Other requests allow to get individual cart and favourite items by identifier.*
 
 # Orders Microservice
 
@@ -46,7 +46,7 @@ PUT /addresses- for updating address (body includes new address' details)
 
 GET /addresses/user/{userId} - for getting all user's addresses list by user identifier
 
-Other requests allow to delete orders and addresses, as well as get individual orders and addresses by identifier.
+*Other requests allow to delete orders and addresses, as well as get individual orders and addresses by identifier.*
 
 # News Microservice
 
@@ -64,4 +64,4 @@ POST /news - for publishing news (body includes news' details)
 
 POST /publishers - for adding new publishers accounts (body includes publisher's details)
 
-Other requests allow to edit and delete news and publidhers, as well as get individual news, publishers and subscriptions by identifier.
+*Other requests allow to edit and delete news and publidhers, as well as get individual news, publishers and subscriptions by identifier.*
